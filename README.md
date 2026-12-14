@@ -1,30 +1,31 @@
 # DSA in C++
 
-A hands-on C++ learning repository covering programming fundamentals, problem-solving exercises, data structures concepts, and algorithm practice.
+A personal learning repository containing C++ programs, problem-solving exercises, and introductory Data Structures and Algorithms practice. It documents progress from programming fundamentals toward core DSA topics.
 
-This repository records the learning process through small programs, lecture examples, and topic-wise practice. The code is intentionally kept as a learning archive: original solutions are preserved rather than rewritten just for presentation.
+## Repository structure
 
-## Repository map
-
-| Folder | What it contains |
+| Folder | Topics |
 |---|---|
-| `01-Patterns` | Pattern-printing exercises |
-| `02-Functions` | Function practice |
-| `03-Arrays` | One-dimensional array exercises |
-| `04-Two-Dimensional-Arrays` | Matrix and 2D-array practice |
-| `05-Pointers` | Pointer fundamentals and exercises |
-| `06-Number-Problems` | Number-based programming problems |
-| `07-Problem-Solving` | Miscellaneous mathematical and applied problems |
-| `08-Lecture-Notes` | Class examples, lecture exercises, and STL introductions |
+| `01-Patterns/` | Pattern printing with loops and nested loops |
+| `02-Functions/` | Function definitions, parameters, and function practice |
+| `03-Arrays/` | Array operations, traversal, and practice questions |
+| `04-Two-Dimensional-Arrays/` | Matrix input/output, traversal, and transpose |
+| `05-Pointers/` | Pointer fundamentals and pointer-based exercises |
+| `06-Number-Problems/` | Factorial, Fibonacci, prime numbers, GCD/LCM, and related problems |
+| `07-Problem-Solving/` | Mathematical and applied programming exercises |
+| `08-Lecture-Notes/` | Lecture examples, class exercises, and introductory STL practice |
+| `09-Recursion/` | Recursive binary search and palindrome checking |
+
+The repository currently contains **64 C++ source files**.
 
 ## Compile and run
 
-Install a C++ compiler such as GCC (g++).
+Use GCC's C++ compiler (`g++`) or another compatible C++ compiler. Most source files are standalone programs, so compile one file at a time.
 
-Compile a source file:
+Compile with C++17:
 
 ```bash
-g++ -std=c++17 path/to/program.cpp -o program
+g++ -std=c++17 -Wall -Wextra path/to/program.cpp -o program
 ```
 
 Run on Linux/macOS:
@@ -36,33 +37,37 @@ Run on Linux/macOS:
 Run on Windows PowerShell:
 
 ```powershell
-g++ -std=c++17 path/to/program.cpp -o program.exe
+g++ -std=c++17 -Wall -Wextra path/to/program.cpp -o program.exe
 ./program.exe
 ```
 
-Use the compiler standard required by the particular exercise if it differs from C++17.
+Use a different C++ standard only when a particular exercise requires it.
 
-## Topics currently represented
+## Current learning areas
 
 - Pattern printing and nested loops
-- Functions
-- One-dimensional and two-dimensional arrays
+- Functions and parameter passing
+- One-dimensional arrays and searching
+- Two-dimensional arrays and matrix operations
 - Pointers
-- Number problems and mathematical logic
-- Array traversal and searching-related exercises
+- Number-based problem solving
+- Recursion
 - Introductory vectors and standard-library usage
+
+## Work in progress
+
+Some files are intentionally incomplete placeholders. Files marked with `todo` or `incomplete` are not finished implementations. A few original exercise files also have generic names because their problem statements are not recorded in the filenames.
+
+The recursive binary-search exercise expects the input array to be sorted before searching.
 
 ## Learning roadmap
 
-Planned areas for continued practice include recursion, sorting and searching, strings, STL containers and algorithms, linked lists, stacks, queues, trees, graphs, and complexity analysis.
+Areas for continued practice include strings, sorting and searching patterns, STL containers and algorithms, linked lists, stacks, queues, trees, graphs, and complexity analysis.
 
 ## Repository conventions
 
 - C++ source files are the primary content.
-- Compiled executables and build output are generated locally and are not committed.
-- Original practice filenames and solutions are retained where their intent is not yet clear.
-- New exercises should be added to the closest topic folder and use descriptive filenames where practical.
-
-## About
-
-A personal C++ and data-structures-and-algorithms learning archive maintained alongside undergraduate computer science studies. It combines a clear topic-based layout with an honest record of practice and progress.
+- Compile programs locally; executables and build output should not be committed.
+- Add new exercises to the closest topic folder.
+- Prefer descriptive filenames when the purpose of an exercise is clear.
+- Preserve original code while maintaining a topic-based directory structure.
